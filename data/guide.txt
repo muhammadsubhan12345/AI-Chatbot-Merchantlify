@@ -1,0 +1,3 @@
+To change password, go to settings and click security.
+To add a product, go to dashboard and click add product.
+To delete a product, go to product list and click delete.
